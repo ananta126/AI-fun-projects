@@ -35,6 +35,12 @@ export default function HomePage() {
           >
             Lab / reset
           </Link>
+          <Link
+            href="/pictures"
+            className="rounded-md border border-line px-5 py-2.5 text-sm text-muted hover:text-text"
+          >
+            Pictures to PDF
+          </Link>
         </div>
         <p className="max-w-xl text-sm leading-6 text-muted">
           You are a data analyst at a large bank. The fraud dashboard says suspicious activity fell.
